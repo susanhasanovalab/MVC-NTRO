@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My MVC App</title>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div style="background:black; color:white; padding:10px;">
+        <a href="/" style="color:white; margin-right:10px;">Home</a>
+        <a href="/Contact" style="color:white;">Contact</a>
+    </div>
+
+    <!-- BODY -->
+    <div>
+        @RenderBody()
+    </div>
+
+    <!-- FOOTER -->
+    <div style="background:black; color:white; padding:10px; margin-top:20px;">
+        Footer
+    </div>
+
+</body>
+</html>
